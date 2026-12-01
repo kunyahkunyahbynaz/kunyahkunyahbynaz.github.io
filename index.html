@@ -6,18 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8f4eb">
 <title>Kunyah-Kunyah by NaZ | Artisan Bakery</title>
-
 <style>
-:root {
-  --bg:#f8f4eb;
-  --paper:#fffdf8;
-  --brown:#35241e;
-  --muted:#806d60;
-  --gold:#b18a53;
-  --line:#e7dccb;
-  --green:#42634b;
-  --green-dark:#304b38;
-}
+:root{--bg:#f8f4eb;--paper:#fffdf8;--brown:#35241e;--muted:#806d60;--gold:#b18a53;--line:#e7dccb;--green:#42634b;--green-dark:#304b38}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
 body{margin:0;background:var(--bg);color:var(--brown);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
@@ -91,106 +81,104 @@ footer a{color:#e4c89a}
 .floating-whatsapp{position:fixed;right:17px;bottom:17px;z-index:15;background:var(--green);color:white;text-decoration:none;padding:13px 17px;border-radius:40px;font-size:12px;font-weight:bold;box-shadow:0 4px 15px #0002}
 @media(max-width:850px){.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.hero{min-height:300px}}
 @media(max-width:520px){
- .header-inner{padding:12px 14px}.brand h1{font-size:19px}.brand p{font-size:8px;letter-spacing:2px}
- .header-link{padding:10px 12px;font-size:11px}
- main{padding:14px}.hero{min-height:280px}.hero-content{padding:25px 21px}
- .hero p{font-size:13px}.intro{padding:34px 5px 15px}
- .products{gap:10px}.product-photo{aspect-ratio:1/1}
- .card-body{padding:10px}.card h3{font-size:18px}
- .card p{font-size:12px}.card .tag{font-size:9px}
- .card select,.card input{font-size:12px;padding:9px}
- .price{font-size:13px}.add-cart{padding:11px 5px;font-size:11px}
- .filters{gap:6px}.filter-button{padding:8px 10px;font-size:11px}
- .tools{gap:7px}.tools input{padding:10px;font-size:12px}
- .tools select{font-size:11px;padding:9px;max-width:42%}
- .cart-actions{grid-template-columns:1fr}
- .floating-whatsapp{right:10px;bottom:10px}
+.header-inner{padding:12px 14px}.brand h1{font-size:19px}.brand p{font-size:8px;letter-spacing:2px}
+.header-link{padding:10px 12px;font-size:11px}
+main{padding:14px}.hero{min-height:280px}.hero-content{padding:25px 21px}
+.hero p{font-size:13px}.intro{padding:34px 5px 15px}
+.products{gap:10px}.product-photo{aspect-ratio:1/1}
+.card-body{padding:10px}.card h3{font-size:18px}
+.card p{font-size:12px}.card .tag{font-size:9px}
+.card select,.card input{font-size:12px;padding:9px}
+.price{font-size:13px}.add-cart{padding:11px 5px;font-size:11px}
+.filters{gap:6px}.filter-button{padding:8px 10px;font-size:11px}
+.tools{gap:7px}.tools input{padding:10px;font-size:12px}
+.tools select{font-size:11px;padding:9px;max-width:42%}
+.cart-actions{grid-template-columns:1fr}
+.floating-whatsapp{right:10px;bottom:10px}
 }
 </style>
 </head>
 <body>
 
 <header class="site-header">
-  <div class="header-inner">
-    <div class="brand">
-      <h1>Kunyah-Kunyah by NaZ</h1>
-      <p>ARTISAN BAKERY · MADE WITH LOVE</p>
-    </div>
-    <a class="header-link" href="https://wa.me/60163160468" target="_blank" rel="noopener">WhatsApp ↗</a>
-  </div>
+<div class="header-inner">
+<div class="brand">
+<h1>Kunyah-Kunyah by NaZ</h1>
+<p>ARTISAN BAKERY · MADE WITH LOVE</p>
+</div>
+<a class="header-link" href="https://wa.me/60163160468" target="_blank" rel="noopener">WhatsApp ↗</a>
+</div>
 </header>
 
 <main>
 <section class="hero">
-  <img src="hero.PNG" alt="Kunyah-Kunyah by NaZ" onerror="this.style.display='none'">
-  <div class="hero-content">
-    <span class="eyebrow">A little sweetness, a lot of love</span>
-    <h2>Manisnya setiap gigitan.</h2>
-    <p>Hidangan homemade yang dibuat dengan penuh kasih untuk melengkapkan setiap momen istimewa anda.</p>
-    <a class="hero-btn" href="#menu">TEROKAI MENU ↓</a>
-  </div>
+<img src="hero.PNG" alt="Kunyah-Kunyah by NaZ" onerror="this.style.display='none'">
+<div class="hero-content">
+<span class="eyebrow">A little sweetness, a lot of love</span>
+<h2>Manisnya setiap gigitan.</h2>
+<p>Hidangan homemade yang dibuat dengan penuh kasih untuk melengkapkan setiap momen istimewa anda.</p>
+<a class="hero-btn" href="#menu">TEROKAI MENU ↓</a>
+</div>
 </section>
 
 <section class="intro" id="menu">
-  <span class="eyebrow">Our Collection</span>
-  <h2>Menu Pilihan Kami</h2>
-  <p>Pilih kegemaran anda, kami sediakan dengan penuh rasa.</p>
+<span class="eyebrow">Our Collection</span>
+<h2>Menu Pilihan Kami</h2>
+<p>Pilih kegemaran anda, kami sediakan dengan penuh rasa.</p>
 </section>
 
 <div class="filters" aria-label="Kategori produk">
-  <button class="filter-button active" data-filter="Semua">Semua Menu</button>
-  <button class="filter-button" data-filter="Kek">Kek</button>
-  <button class="filter-button" data-filter="Brownies">Brownies</button>
-  <button class="filter-button" data-filter="Cheesekut">Cheesekut</button>
-  <button class="filter-button" data-filter="Muffin">Muffin</button>
-  <button class="filter-button" data-filter="Hokkaido">Hokkaido Muffin</button>
-  <button class="filter-button" data-filter="Cheesecake">Cheesecake</button>
-  <button class="filter-button" data-filter="Cream Puff">Mini Creampuff</button>
+<button class="filter-button active" data-filter="Semua">Semua Menu</button>
+<button class="filter-button" data-filter="Kek">Kek</button>
+<button class="filter-button" data-filter="Brownies">Brownies</button>
+<button class="filter-button" data-filter="Cheesekut">Cheesekut</button>
+<button class="filter-button" data-filter="Muffin">Muffin</button>
+<button class="filter-button" data-filter="Hokkaido">Hokkaido Muffin</button>
+<button class="filter-button" data-filter="Cheesecake">Cheesecake</button>
+<button class="filter-button" data-filter="Cream Puff">Mini Creampuff</button>
 </div>
 
 <div class="tools">
-  <input id="search" type="text" placeholder="Cari menu kegemaran..." aria-label="Cari produk">
-  <select id="sort" aria-label="Susun produk">
-    <option value="default">Susunan asal</option>
-    <option value="low">Harga terendah</option>
-    <option value="high">Harga tertinggi</option>
-    <option value="az">Nama A–Z</option>
-  </select>
+<input id="search" type="text" placeholder="Cari menu kegemaran..." aria-label="Cari produk">
+<select id="sort" aria-label="Susun produk">
+<option value="default">Susunan asal</option>
+<option value="low">Harga terendah</option>
+<option value="high">Harga tertinggi</option>
+<option value="az">Nama A–Z</option>
+</select>
 </div>
 <div class="results" id="results"></div>
 <section class="products" id="products"></section>
 
 <section class="cart-section" id="cart">
-  <h2 class="cart-heading">Pesanan Anda</h2>
-  <p class="cart-subtitle">Semak pilihan anda sebelum menghantar pesanan.</p>
-  <p>🛍️ Item dalam cart: <strong id="cart-count">0</strong></p>
-  <div id="cart-items"><p class="empty-cart">Cart anda masih kosong.</p></div>
-  <p id="cart-pieces" class="cart-note"></p>
-
-  <div class="total-area">
-    <div class="total-row">
-      <span>Jumlah pesanan</span>
-      <span class="amount" id="cart-total">RM0.00</span>
-    </div>
-    <div class="total-row deposit-row">
-      <span><strong>Deposit 50%</strong><br><small>Perlu bank in</small></span>
-      <span class="amount" id="cart-deposit">RM0.00</span>
-    </div>
-  </div>
-
-  <p id="cart-note" class="cart-note"></p>
-  <div class="cart-actions">
-    <button class="secondary-button" id="clear-cart" type="button">Kosongkan Cart</button>
-    <button class="primary-button" id="order-whatsapp" type="button">Teruskan ke WhatsApp ↗</button>
-  </div>
+<h2 class="cart-heading">Pesanan Anda</h2>
+<p class="cart-subtitle">Semak pilihan anda sebelum menghantar pesanan.</p>
+<p>🛍️ Item dalam cart: <strong id="cart-count">0</strong></p>
+<div id="cart-items"><p class="empty-cart">Cart anda masih kosong.</p></div>
+<p id="cart-pieces" class="cart-note"></p>
+<div class="total-area">
+<div class="total-row">
+<span>Jumlah pesanan</span>
+<span class="amount" id="cart-total">RM0.00</span>
+</div>
+<div class="total-row deposit-row">
+<span><strong>Deposit 50%</strong><br><small>Perlu bank in</small></span>
+<span class="amount" id="cart-deposit">RM0.00</span>
+</div>
+</div>
+<p id="cart-note" class="cart-note"></p>
+<div class="cart-actions">
+<button class="secondary-button" id="clear-cart" type="button">Kosongkan Cart</button>
+<button class="primary-button" id="order-whatsapp" type="button">Teruskan ke WhatsApp ↗</button>
+</div>
 </section>
 </main>
 
 <footer>
-  <h2>Kunyah-Kunyah by NaZ</h2>
-  <p>MANISNYA SETIAP GIGITAN</p>
-  <p>Homemade with love, made for your special moments.</p>
-  <a href="https://wa.me/60163160468" target="_blank" rel="noopener">Hubungi kami melalui WhatsApp</a>
+<h2>Kunyah-Kunyah by NaZ</h2>
+<p>MANISNYA SETIAP GIGITAN</p>
+<p>Homemade with love, made for your special moments.</p>
+<a href="https://wa.me/60163160468" target="_blank" rel="noopener">Hubungi kami melalui WhatsApp</a>
 </footer>
 
 <a class="floating-whatsapp" href="https://wa.me/60163160468" target="_blank" rel="noopener">WhatsApp ↗</a>
@@ -202,59 +190,42 @@ const WHATSAPP_NUMBER = "60163160468";
 const CART_KEY = "kunyahkunyah_cart_v4";
 
 const products = [
- {id:"pisang",name:"Kek Pisang",category:"Kek",image:"kek-pisang.JPG",emoji:"🍌",description:"Kek pisang homemade dengan pilihan topping dan cheese.",options:[
- ["Classic",30],["Chocolate",35],["Double Choc. (Extra Choc Drizzle)",38],["2 Benua (Classic + Choc.)",35],["Classic Cheese (Full)",40],["Choc. Cheese (Full)",46],["2 Benua Cheese (Full)",46],["2 Benua Cheese (Half)",44]],topping:true},
+{id:"pisang",name:"Kek Pisang",category:"Kek",image:"kek-pisang.JPG",emoji:"🍌",description:"Kek pisang homemade dengan pilihan topping dan cheese.",options:[
+["Classic",30],["Chocolate",35],["Double Choc. (Extra Choc Drizzle)",38],["2 Benua (Classic + Choc.)",35],["Classic Cheese (Full)",40],["Choc. Cheese (Full)",46],["2 Benua Cheese (Full)",46],["2 Benua Cheese (Half)",44]],topping:true},
 
- {id:"brownies",name:"Brownies 8×8 Inch",category:"Brownies",image:"brownies.JPG",emoji:"🍫",description:"36 pcs setiap kotak. Pilih flavour kegemaran anda.",options:[
- ["Plain",35],["Hazelnut / Biscoff Spread (Can Mix)",44],["Hazelnut Spread + Nuts",50],["Hazelnut Spread + Biscoff Crumb",50],["Biscoff Spread + Nuts",50],["Biscoff Spread + Biscoff Crumb",50],["Cadbury",60],["KitKat",60],["Oreo Crumb",47],["Mix Flavour (4 Flavours)",58]]},
+{id:"brownies",name:"Brownies 8×8 Inch",category:"Brownies",image:"brownies.JPG",emoji:"🍫",description:"36 pcs setiap kotak. Pilih flavour kegemaran anda.",options:[
+["Plain",35],["Hazelnut / Biscoff Spread (Can Mix)",44],["Hazelnut Spread + Nuts",50],["Hazelnut Spread + Biscoff Crumb",50],["Biscoff Spread + Nuts",50],["Biscoff Spread + Biscoff Crumb",50],["Cadbury",60],["KitKat",60],["Oreo Crumb",47],["Mix Flavour (4 Flavours)",58]]},
 
- {id:"redvelvet",name:"Brownies Red Velvet Cheese",category:"Brownies",image:"brownies-red-velvet-cheese.JPG",emoji:"❤️",description:"Brownies red velvet dengan cheese. Saiz 8 inch.",options:[["8 inch",62]]},
+{id:"redvelvet",name:"Brownies Red Velvet Cheese",category:"Brownies",image:"brownies-red-velvet-cheese.JPG",emoji:"❤️",description:"Brownies red velvet dengan cheese. Saiz 8 inch.",options:[["8 inch",62]]},
 
- {id:"batik",name:"Kek Batik Ganache",category:"Kek",image:"kek-batik-ganache.JPG",emoji:"🍫",description:"Kek batik dengan topping ganache coklat.",options:[["8 inch",55],["6 inch",35],["Mini 4 oz",3]]},
+{id:"batik",name:"Kek Batik Ganache",category:"Kek",image:"kek-batik-ganache.JPG",emoji:"🍫",description:"Kek batik dengan topping ganache coklat.",options:[["8 inch",55],["6 inch",35],["Mini 4 oz",3]]},
 
- {id:"cheesekut",name:"Mini Cheesekut 4 oz",category:"Cheesekut",image:"mini.cheesekut.jpg",emoji:"🧀",description:"Mini cheesekut dalam pilihan Oreo, Biscoff dan Nestum. RM2 sebiji.",flavours:[["Oreo",2],["Biscoff",2],["Nestum",2]]},
+{id:"buttercake",name:"Kek Butter",category:"Kek",image:"butter-cake.JPG",emoji:"🍰",description:"Kek butter homemade dengan rasa klasik.",options:[
+["8 inch",37],["6 inch",25]]},
 
- {id:"muffinpisang",name:"Muffin Pisang",category:"Muffin",image:"muffin.jpg",emoji:"🧁",description:"Muffin pisang homemade. 50 pcs untuk setiap set.",options:[["Original — 50 pcs",30,50],["Chocolate — 50 pcs",35,50]]},
+{id:"cheesekut",name:"Mini Cheesekut 4 oz",category:"Cheesekut",image:"mini.cheesekut.jpg",emoji:"🧀",description:"Mini cheesekut dalam pilihan Oreo, Biscoff dan Nestum. RM2 sebiji.",flavours:[["Oreo",2],["Biscoff",2],["Nestum",2]]},
 
- {id:"muffinchoc",name:"Mini Chocolate Muffin",category:"Muffin",image:"muffin-chocolate-moist.JPG",emoji:"🧁",description:"Mini Chocolate Muffin. 30 pcs setiap set.",options:[["30 pcs",30,30]]},
+{id:"muffinpisang",name:"Muffin Pisang",category:"Muffin",image:"muffin.jpg",emoji:"🧁",description:"Muffin pisang homemade. 50 pcs untuk setiap set.",options:[["Original — 50 pcs",30,50],["Chocolate — 50 pcs",35,50]]},
 
- {id:"hokkaido",name:"Hokkaido Muffin",category:"Hokkaido",image:"hokkaido-muffin.JPG",emoji:"🧁",description:"Pilih set yang sesuai dengan keperluan anda.",options:[["Set Regular — 16 pcs",25,16],["Set Family — 25 pcs",38,25],["Set Party — 50 pcs",77,50],["Set Celebration — 75 pcs",116,75],["Set Grand — 100 pcs",150,100]]},
+{id:"muffinchoc",name:"Mini Chocolate Muffin",category:"Muffin",image:"muffin-chocolate-moist.JPG",emoji:"🧁",description:"Mini Chocolate Muffin. 30 pcs setiap set.",options:[["30 pcs",30,30]]},
 
- {id:"minibite",name:"Mini Bite Mini Cheesecake",category:"Cheesecake",image:"mini burncheesecake.JPG",emoji:"🍰",description:"Mini Bite Mini Cheesecake dengan pilihan topping Hazelnut, Biscoff atau Iceberg. 25 pcs setiap set.",options:[
- ["Hazelnut — 25 pcs",35,25],
- ["Biscoff — 25 pcs",35,25],
- ["Iceberg — 25 pcs",35,25]]},
+{id:"hokkaido",name:"Hokkaido Muffin",category:"Hokkaido",image:"hokkaido-muffin.JPG",emoji:"🧁",description:"Pilih set yang sesuai dengan keperluan anda.",options:[
+["Set Regular — 16 pcs",25,16],["Set Family — 25 pcs",38,25],["Set Party — 50 pcs",77,50],["Set Celebration — 75 pcs",116,75],["Set Grand — 100 pcs",150,100]]},
 
- {id:"burncheesecake",name:"Burn Cheesecake",category:"Cheesecake",image:"cheesecake.JPG",emoji:"🍰",description:"Burn Cheesecake dengan pilihan topping kegemaran anda.",options:[
- ["Plain",50],
- ["Hazelnut / Biscoff Spread",55],
- ["Hazelnut Spread + Strawberry",78],
- ["Hazelnut / Biscoff Spread + Fruit + Choc. Bar",75],
- ["Biscoff Spread + Biscuit",58],
- ["Iceberg Burn Cheesecake",72]]},
+{id:"minibite",name:"Mini Bite Mini Cheesecake",category:"Cheesecake",image:"mini burncheesecake.JPG",emoji:"🍰",description:"Mini Bite Mini Cheesecake dengan pilihan topping Hazelnut, Biscoff atau Iceberg. 25 pcs setiap set.",options:[
+["Hazelnut — 25 pcs",35,25],["Biscoff — 25 pcs",35,25],["Iceberg — 25 pcs",35,25]]},
 
- {id:"creampuff",name:"Mini Creampuff",category:"Cream Puff",image:"creampuff.JPG",emoji:"🍮",description:"Mini Creampuff homemade. Pilih kuantiti pek.",options:[
- ["25 pcs",18,25],
- ["30 pcs",21,30],
- ["50 pcs",36,50]]}
+{id:"burncheesecake",name:"Burn Cheesecake",category:"Cheesecake",image:"cheesecake.JPG",emoji:"🍰",description:"Burn Cheesecake dengan pilihan topping kegemaran anda.",options:[
+["Plain",50],["Hazelnut / Biscoff Spread",55],["Hazelnut Spread + Strawberry",78],["Hazelnut / Biscoff Spread + Fruit + Choc. Bar",75],["Biscoff Spread + Biscuit",58],["Iceberg Burn Cheesecake",72]]},
+
+{id:"creampuff",name:"Mini Creampuff",category:"Cream Puff",image:"creampuff.JPG",emoji:"🍮",description:"Mini Creampuff homemade. Pilih kuantiti pek.",options:[
+["25 pcs",18,25],["30 pcs",21,30],["50 pcs",36,50]]}
 ];
 
-  {
- id:"buttercake",
- name:"Kek Butter",
- category:"Kek",
- image:"butter-cake.JPG",
- emoji:"🍰",
- description:"Kek butter homemade dengan rasa klasik.",
- options:[
-  ["8 inch",37],
-  ["6 inch",25]
-]}
-  
 let cart = [];
 try {
- const saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
- if(Array.isArray(saved)) cart = saved;
+const saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+if(Array.isArray(saved)) cart = saved;
 } catch(e) { cart = []; }
 
 let activeFilter = "Semua";
@@ -263,178 +234,178 @@ function money(n){return "RM"+Number(n).toFixed(2)}
 function safe(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 
 function renderProducts(){
- const search = document.getElementById("search").value.trim().toLowerCase();
- const sort = document.getElementById("sort").value;
- let list = products.filter(p =>
-   (activeFilter==="Semua" || p.category===activeFilter) &&
-   (p.name.toLowerCase().includes(search) || p.description.toLowerCase().includes(search))
- );
+const search = document.getElementById("search").value.trim().toLowerCase();
+const sort = document.getElementById("sort").value;
+let list = products.filter(p =>
+(activeFilter==="Semua" || p.category===activeFilter) &&
+(p.name.toLowerCase().includes(search) || p.description.toLowerCase().includes(search))
+);
 
- if(sort==="low") list.sort((a,b)=>minPrice(a)-minPrice(b));
- if(sort==="high") list.sort((a,b)=>minPrice(b)-minPrice(a));
- if(sort==="az") list.sort((a,b)=>a.name.localeCompare(b.name,"ms"));
+if(sort==="low") list.sort((a,b)=>minPrice(a)-minPrice(b));
+if(sort==="high") list.sort((a,b)=>minPrice(b)-minPrice(a));
+if(sort==="az") list.sort((a,b)=>a.name.localeCompare(b.name,"ms"));
 
- document.getElementById("results").textContent = `${list.length} menu dipaparkan`;
- const container = document.getElementById("products");
- container.innerHTML = "";
+document.getElementById("results").textContent = `${list.length} menu dipaparkan`;
+const container = document.getElementById("products");
+container.innerHTML = "";
 
- list.forEach(p=>{
-  const card = document.createElement("article");
-  card.className = "card";
-  let options = "";
+list.forEach(p=>{
+const card = document.createElement("article");
+card.className = "card";
+let options = "";
 
-  if(p.flavours){
-   options = p.flavours.map(f=>`
-    <label>${safe(f[0])} — ${money(f[1])} / pcs</label>
-    <input class="flavour-qty" type="number" min="0" value="0" data-flavour="${safe(f[0])}" data-price="${f[1]}">`).join("");
-  } else if(p.options){
-   options = `<label>Pilihan</label><select class="variant">${
-    p.options.map((o,i)=>`<option value="${i}" data-price="${o[1]}" data-pieces="${o[2]||""}">${safe(o[0])} — ${money(o[1])}${o[2]?" ("+o[2]+" pcs)":""}</option>`).join("")
-   }</select>`;
-  } else {
-   options = `<label>Flavour / catatan</label><input class="note" type="text" placeholder="Contoh: Original">`;
-  }
+if(p.flavours){
+options = p.flavours.map(f=>`
+<label>${safe(f[0])} — ${money(f[1])} / pcs</label>
+<input class="flavour-qty" type="number" min="0" value="0" data-flavour="${safe(f[0])}" data-price="${f[1]}">`).join("");
+} else if(p.options){
+options = `<label>Pilihan</label><select class="variant">${
+p.options.map((o,i)=>`<option value="${i}" data-price="${o[1]}" data-pieces="${o[2]||""}">${safe(o[0])} — ${money(o[1])}${o[2]?" ("+o[2]+" pcs)":""}</option>`).join("")
+}</select>`;
+} else {
+options = `<label>Flavour / catatan</label><input class="note" type="text" placeholder="Contoh: Original">`;
+}
 
-  card.innerHTML = `
-   <div class="product-photo">
-    <img src="${safe(p.image)}" alt="${safe(p.name)}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <span class="photo-fallback" style="display:none">${p.emoji}</span>
-   </div>
-   <div class="card-body">
-    <span class="tag">${safe(p.category)}</span>
-    <h3>${safe(p.name)}</h3>
-    <p>${safe(p.description)}</p>
-    ${options}
-    ${!p.flavours?`<label>Kuantiti ${p.unpriced?"":p.id==="batik"?"unit / pcs":"unit / set"}</label><input class="quantity" type="number" min="1" value="1">`:""}
-    <div class="price">${p.unpriced?"Harga: Sila tanya":""}</div>
-    <button class="add-cart" type="button">Tambah ke Cart</button>
-   </div>`;
+card.innerHTML = `
+<div class="product-photo">
+<img src="${safe(p.image)}" alt="${safe(p.name)}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+<span class="photo-fallback" style="display:none">${p.emoji}</span>
+</div>
+<div class="card-body">
+<span class="tag">${safe(p.category)}</span>
+<h3>${safe(p.name)}</h3>
+<p>${safe(p.description)}</p>
+${options}
+${!p.flavours?`<label>Kuantiti ${p.unpriced?"":p.id==="batik"?"unit / pcs":"unit / set"}</label><input class="quantity" type="number" min="1" value="1">`:""}
+<div class="price">${p.unpriced?"Harga: Sila tanya":""}</div>
+<button class="add-cart" type="button">Tambah ke Cart</button>
+</div>`;
 
-  const priceBox = card.querySelector(".price");
-  const update = ()=>{
-   if(p.flavours){
-    let q=0,total=0;
-    card.querySelectorAll(".flavour-qty").forEach(i=>{const n=Math.max(0,parseInt(i.value)||0);q+=n;total+=n*Number(i.dataset.price)});
-    priceBox.textContent=q?`${q} pcs — ${money(total)}`:"RM2 sebiji";
-   } else if(p.unpriced){priceBox.textContent="Harga: Sila tanya"}
-   else {
-    const o=card.querySelector(".variant").selectedOptions[0];
-    const q=Math.max(1,parseInt(card.querySelector(".quantity").value)||1);
-    priceBox.textContent=`${q} × ${money(o.dataset.price)} = ${money(q*Number(o.dataset.price))}`;
-   }
-  };
-  card.querySelectorAll("select,input").forEach(el=>{el.addEventListener("input",update);el.addEventListener("change",update)});
-  card.querySelector(".add-cart").addEventListener("click",()=>{
-   if(p.flavours){
-    let added=0;
-    card.querySelectorAll(".flavour-qty").forEach(i=>{
-     const q=Math.max(0,parseInt(i.value)||0);
-     if(q){cart.push({id:Date.now()+Math.random(),product:p.name,variant:i.dataset.flavour,quantity:q,price:Number(i.dataset.price),pieces:null});added++;i.value=0}
-    });
-    if(!added){alert("Sila masukkan kuantiti flavour terlebih dahulu.");return}
-   } else {
-    let variant="",price=null,pieces=null;
-    if(p.options){
-     const o=card.querySelector(".variant").selectedOptions[0];
-     variant=p.options[Number(o.value)][0];
-     price=Number(o.dataset.price);
-     pieces=o.dataset.pieces?Number(o.dataset.pieces):null;
-    } else {
-     variant=card.querySelector(".note").value.trim();
-    }
-    if(p.id==="pisang") variant += (variant?" | ":"")+"Topping: "+(card.querySelector(".topping")?.value||"Choc. Chunk");
-    const q=Math.max(1,parseInt(card.querySelector(".quantity").value)||1);
-    cart.push({id:Date.now()+Math.random(),product:p.name,variant,quantity:q,price,pieces});
-   }
-   saveAndRender();
-   document.getElementById("cart").scrollIntoView({behavior:"smooth",block:"start"});
-  });
-  if(p.id==="pisang"){
-   const select=document.createElement("select");
-   select.className="topping";
-   select.innerHTML='<option>Choc. Chunk</option><option>Pisang Slice</option>';
-   const label=document.createElement("label");label.textContent="Pilihan topping";
-   const variantLabel=card.querySelector("label");
-   variantLabel.parentNode.insertBefore(label,variantLabel.nextSibling);
-   label.after(select);
-  }
-  update();
-  container.appendChild(card);
- });
+const priceBox = card.querySelector(".price");
+const update = ()=>{
+if(p.flavours){
+let q=0,total=0;
+card.querySelectorAll(".flavour-qty").forEach(i=>{const n=Math.max(0,parseInt(i.value)||0);q+=n;total+=n*Number(i.dataset.price)});
+priceBox.textContent=q?`${q} pcs — ${money(total)}`:"RM2 sebiji";
+} else if(p.unpriced){priceBox.textContent="Harga: Sila tanya"}
+else {
+const o=card.querySelector(".variant").selectedOptions[0];
+const q=Math.max(1,parseInt(card.querySelector(".quantity").value)||1);
+priceBox.textContent=`${q} × ${money(o.dataset.price)} = ${money(q*Number(o.dataset.price))}`;
+}
+};
+card.querySelectorAll("select,input").forEach(el=>{el.addEventListener("input",update);el.addEventListener("change",update)});
+card.querySelector(".add-cart").addEventListener("click",()=>{
+if(p.flavours){
+let added=0;
+card.querySelectorAll(".flavour-qty").forEach(i=>{
+const q=Math.max(0,parseInt(i.value)||0);
+if(q){cart.push({id:Date.now()+Math.random(),product:p.name,variant:i.dataset.flavour,quantity:q,price:Number(i.dataset.price),pieces:null});added++;i.value=0}
+});
+if(!added){alert("Sila masukkan kuantiti flavour terlebih dahulu.");return}
+} else {
+let variant="",price=null,pieces=null;
+if(p.options){
+const o=card.querySelector(".variant").selectedOptions[0];
+variant=p.options[Number(o.value)][0];
+price=Number(o.dataset.price);
+pieces=o.dataset.pieces?Number(o.dataset.pieces):null;
+} else {
+variant=card.querySelector(".note").value.trim();
+}
+if(p.id==="pisang") variant += (variant?" | ":"")+"Topping: "+(card.querySelector(".topping")?.value||"Choc. Chunk");
+const q=Math.max(1,parseInt(card.querySelector(".quantity").value)||1);
+cart.push({id:Date.now()+Math.random(),product:p.name,variant,quantity:q,price,pieces});
+}
+saveAndRender();
+document.getElementById("cart").scrollIntoView({behavior:"smooth",block:"start"});
+});
+if(p.id==="pisang"){
+const select=document.createElement("select");
+select.className="topping";
+select.innerHTML='<option>Choc. Chunk</option><option>Pisang Slice</option>';
+const label=document.createElement("label");label.textContent="Pilihan topping";
+const variantLabel=card.querySelector("label");
+variantLabel.parentNode.insertBefore(label,variantLabel.nextSibling);
+label.after(select);
+}
+update();
+container.appendChild(card);
+});
 }
 
 function minPrice(p){
- if(p.flavours)return 2;
- if(p.options)return Math.min(...p.options.map(o=>o[1]));
- return 0;
+if(p.flavours)return 2;
+if(p.options)return Math.min(...p.options.map(o=>o[1]));
+return 0;
 }
 
 function saveAndRender(){
- try{localStorage.setItem(CART_KEY,JSON.stringify(cart))}catch(e){}
- renderCart();
+try{localStorage.setItem(CART_KEY,JSON.stringify(cart))}catch(e){}
+renderCart();
 }
 function removeItem(id){cart=cart.filter(i=>i.id!==id);saveAndRender()}
 function renderCart(){
- const box=document.getElementById("cart-items");box.innerHTML="";
- let total=0,count=0,pieces=0,unpriced=0;
- cart.forEach(item=>{
-  const q=Math.max(1,Number(item.quantity)||1);
-  const hasPrice=item.price!==null&&item.price!==undefined&&Number.isFinite(Number(item.price));
-  const sub=hasPrice?Number(item.price)*q:null;
-  if(hasPrice)total+=sub;else unpriced++;
-  count+=q;
-  if(item.pieces)pieces+=Number(item.pieces)*q;
+const box=document.getElementById("cart-items");box.innerHTML="";
+let total=0,count=0,pieces=0,unpriced=0;
+cart.forEach(item=>{
+const q=Math.max(1,Number(item.quantity)||1);
+const hasPrice=item.price!==null&&item.price!==undefined&&Number.isFinite(Number(item.price));
+const sub=hasPrice?Number(item.price)*q:null;
+if(hasPrice)total+=sub;else unpriced++;
+count+=q;
+if(item.pieces)pieces+=Number(item.pieces)*q;
 
-  const row=document.createElement("div");row.className="cart-item";
-  const details=document.createElement("div");details.className="cart-item-details";
-  const title=document.createElement("strong");title.textContent=item.product;
-  const desc=document.createElement("small");desc.textContent=(item.variant?item.variant+" · ":"")+q+" unit";
-  const amount=document.createElement("div");amount.textContent=hasPrice?money(sub):"Harga perlu disahkan";
-  details.append(title,desc,amount);
-  const remove=document.createElement("button");remove.className="remove-button";remove.type="button";remove.textContent="Buang";
-  remove.addEventListener("click",()=>removeItem(item.id));
-  row.append(details,remove);box.appendChild(row);
- });
- if(!cart.length)box.innerHTML='<p class="empty-cart">Cart anda masih kosong. Pilih menu untuk mula membuat pesanan.</p>';
- document.getElementById("cart-count").textContent=count;
- document.getElementById("cart-total").textContent=money(total);
- document.getElementById("cart-deposit").textContent=money(Math.round(total*50)/100);
- document.getElementById("cart-pieces").textContent=pieces?`Jumlah pcs bagi set yang dinyatakan: ${pieces} pcs`:"";
- document.getElementById("cart-note").textContent=unpriced?"Harga bagi produk tanpa harga belum termasuk dalam jumlah dan deposit. Sila sahkan melalui WhatsApp.":"Deposit dikira sebanyak 50% daripada jumlah harga yang diketahui.";
+const row=document.createElement("div");row.className="cart-item";
+const details=document.createElement("div");details.className="cart-item-details";
+const title=document.createElement("strong");title.textContent=item.product;
+const desc=document.createElement("small");desc.textContent=(item.variant?item.variant+" · ":"")+q+" unit";
+const amount=document.createElement("div");amount.textContent=hasPrice?money(sub):"Harga perlu disahkan";
+details.append(title,desc,amount);
+const remove=document.createElement("button");remove.className="remove-button";remove.type="button";remove.textContent="Buang";
+remove.addEventListener("click",()=>removeItem(item.id));
+row.append(details,remove);box.appendChild(row);
+});
+if(!cart.length)box.innerHTML='<p class="empty-cart">Cart anda masih kosong. Pilih menu untuk mula membuat pesanan.</p>';
+document.getElementById("cart-count").textContent=count;
+document.getElementById("cart-total").textContent=money(total);
+document.getElementById("cart-deposit").textContent=money(Math.round(total*50)/100);
+document.getElementById("cart-pieces").textContent=pieces?`Jumlah pcs bagi set yang dinyatakan: ${pieces} pcs`:"";
+document.getElementById("cart-note").textContent=unpriced?"Harga bagi produk tanpa harga belum termasuk dalam jumlah dan deposit. Sila sahkan melalui WhatsApp.":"Deposit dikira sebanyak 50% daripada jumlah harga yang diketahui.";
 }
 
 function orderWhatsApp(){
- if(!cart.length){alert("Cart kosong. Sila tambah produk dahulu.");return}
- let msg="Assalamualaikum Kunyah-Kunyah by NaZ! 😊\nSaya ingin membuat pesanan:\n\n";
- let total=0,unpriced=false;
- cart.forEach((item,i)=>{
-  const q=Math.max(1,Number(item.quantity)||1);
-  const hasPrice=item.price!==null&&item.price!==undefined&&Number.isFinite(Number(item.price));
-  const sub=hasPrice?Number(item.price)*q:null;
-  msg+=`${i+1}. ${item.product}\n`;
-  if(item.variant)msg+=`   Pilihan: ${item.variant}\n`;
-  msg+=`   Kuantiti: ${q}\n`;
-  if(item.pieces)msg+=`   Jumlah pcs: ${item.pieces*q}\n`;
-  if(hasPrice){msg+=`   Harga: ${money(sub)}\n`;total+=sub}
-  else{msg+="   Harga: Sila sahkan\n";unpriced=true}
-  msg+="\n";
- });
- msg+=`Jumlah harga yang diketahui: ${money(total)}\n`;
- msg+=`Deposit 50% (Perlu Bank In): ${money(Math.round(total*50)/100)}\n`;
- if(unpriced)msg+="Nota: Harga produk tanpa harga belum termasuk dalam jumlah.\n";
- msg+="\nNama pelanggan:\nTarikh/tempahan:\n\nTerima kasih!";
- window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+if(!cart.length){alert("Cart kosong. Sila tambah produk dahulu.");return}
+let msg="Assalamualaikum Kunyah-Kunyah by NaZ! 😊\nSaya ingin membuat pesanan:\n\n";
+let total=0,unpriced=false;
+cart.forEach((item,i)=>{
+const q=Math.max(1,Number(item.quantity)||1);
+const hasPrice=item.price!==null&&item.price!==undefined&&Number.isFinite(Number(item.price));
+const sub=hasPrice?Number(item.price)*q:null;
+msg+=`${i+1}. ${item.product}\n`;
+if(item.variant)msg+=`   Pilihan: ${item.variant}\n`;
+msg+=`   Kuantiti: ${q}\n`;
+if(item.pieces)msg+=`   Jumlah pcs: ${item.pieces*q}\n`;
+if(hasPrice){msg+=`   Harga: ${money(sub)}\n`;total+=sub}
+else{msg+="   Harga: Sila sahkan\n";unpriced=true}
+msg+="\n";
+});
+msg+=`Jumlah harga yang diketahui: ${money(total)}\n`;
+msg+=`Deposit 50% (Perlu Bank In): ${money(Math.round(total*50)/100)}\n`;
+if(unpriced)msg+="Nota: Harga produk tanpa harga belum termasuk dalam jumlah.\n";
+msg+="\nNama pelanggan:\nTarikh/tempahan:\n\nTerima kasih!";
+window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
 }
 
 document.querySelectorAll(".filter-button").forEach(b=>b.addEventListener("click",()=>{
- document.querySelectorAll(".filter-button").forEach(x=>x.classList.remove("active"));
- b.classList.add("active");activeFilter=b.dataset.filter;renderProducts();
+document.querySelectorAll(".filter-button").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");activeFilter=b.dataset.filter;renderProducts();
 }));
 document.getElementById("search").addEventListener("input",renderProducts);
 document.getElementById("sort").addEventListener("change",renderProducts);
 document.getElementById("clear-cart").addEventListener("click",()=>{
- if(!cart.length){alert("Cart sudah kosong.");return}
- if(confirm("Nak kosongkan semua item dalam cart?")){cart=[];saveAndRender()}
+if(!cart.length){alert("Cart sudah kosong.");return}
+if(confirm("Nak kosongkan semua item dalam cart?")){cart=[];saveAndRender()}
 });
 document.getElementById("order-whatsapp").addEventListener("click",orderWhatsApp);
 
