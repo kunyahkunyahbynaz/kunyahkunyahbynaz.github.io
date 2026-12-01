@@ -239,6 +239,18 @@ const products = [
  ["50 pcs",36,50]]}
 ];
 
+  {
+ id:"buttercake",
+ name:"Kek Butter",
+ category:"Kek",
+ image:"butter-cake.JPG",
+ emoji:"🍰",
+ description:"Kek butter homemade dengan rasa klasik.",
+ options:[
+  ["8 inch",37],
+  ["6 inch",25]
+]}
+  
 let cart = [];
 try {
  const saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
